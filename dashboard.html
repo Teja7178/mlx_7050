@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Traffic Analytics Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#f5f7fb;
+  display:flex;
+  min-height:100vh;
+  color:#333;
+}
+
+/* Sidebar */
+.sidebar{
+  width:90px;
+  background:white;
+  box-shadow:0 0 20px rgba(0,0,0,0.08);
+  padding:20px 10px;
+}
+
+.sidebar a{
+  display:block;
+  text-align:center;
+  margin:20px 0;
+  font-size:1.4rem;
+  color:#1e1386;
+  text-decoration:none;
+}
+
+/* Main */
+.main{
+  flex:1;
+  padding:25px;
+}
+
+/* Header */
+.header{
+  margin-bottom:25px;
+}
+
+.header h1{
+  font-size:2rem;
+  font-weight:700;
+}
+
+/* Stats */
+.stats{
+  display:grid;
+  grid-template-columns: repeat(4,1fr);
+  gap:20px;
+}
+
+.stat{
+  background:white;
+  padding:20px;
+  border-radius:14px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.stat h3{
+  font-size:0.9rem;
+  color:#888;
+}
+
+.stat span{
+  font-size:1.6rem;
+  font-weight:700;
+  color:#2711a7;
+}
+
+/* Content Grid */
+.content{
+  margin-top:25px;
+  display:grid;
+  grid-template-columns: 2fr 1fr;
+  gap:20px;
+}
+
+/* Video */
+.video-box{
+  background:white;
+  border-radius:14px;
+  padding:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+video{
+  width:100%;
+  border-radius:10px;
+}
+
+/* Chart */
+.chart{
+  background:white;
+  border-radius:14px;
+  padding:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.fake-chart{
+  height:200px;
+  background:linear-gradient(180deg,#1c1497,#ffd1ea);
+  border-radius:10px;
+  margin-top:10px;
+}
+
+/* Bottom Chart */
+.bottom{
+  margin-top:25px;
+  background:white;
+  padding:20px;
+  border-radius:14px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.footer{
+  margin-top:20px;
+  text-align:center;
+  font-size:0.85rem;
+  color:#777;
+}
+
+/* Responsive */
+@media(max-width:900px){
+  .stats{grid-template-columns: repeat(2,1fr);}
+  .content{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <a href="index.html">🏠</a>
+  <a href="#">📊</a>
+  <a href="#">🚨</a>
+  <a href="#">⚙</a>
+</div>
+
+<div class="main">
+
+  <div class="header">
+    <h1>Traffic Analytics Dashboard</h1>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><h3>Vehicles Rate</h3><span>1</span></div>
+    <div class="stat"><h3>Total Vehicles</h3><span>36</span></div>
+    <div class="stat"><h3>FPS</h3><span>0</span></div>
+    <div class="stat"><h3>Resolution</h3><span>1920×1080</span></div>
+  </div>
+
+  <div class="content">
+    <div class="video-box">
+      <h3>Live Traffic Feed</h3>
+      <video controls>
+        <source src="output.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="chart">
+      <h3>Traffic per Minute</h3>
+      <div class="fake-chart"></div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <h3>Cumulative Traffic</h3>
+    <div class="fake-chart" style="height:150px;"></div>
+  </div>
+
+  <div class="footer">
+    © 2026 AI Traffic Analytics
+  </div>
+
+</div>
+
+</body>
+</html>

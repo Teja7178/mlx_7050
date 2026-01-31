@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title> MLX's AI Traffic Vision | Ultra Pro Max</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-bar">
+  <div class="title">
+    <h1>🚦MLX's  AI Traffic Vision System</h1>
+    <p>Next-Gen Vehicle & Violation Detection Platform</p>
+  </div>
+
+<button class="see-result-btn" onclick="openResults()">
+  👁️ SEE RESULTS
+</button>
+<script>
+function openResults() {
+  window.location.href = "dashboard.html";
+}
+</script>
+
+
+</header>
+
+
+  
+
+  <section class="grid">
+
+    <div class="card neon-blue">
+      <h2>🚗 Car Detection</h2>
+      <input type="file" accept="video/*">
+      <video controls></video>
+      <span class="status idle">submit</span>
+    </div>
+
+    <div class="card neon-red">
+      <h2>🔥 Stunt Detection</h2>
+      <input type="file" accept="video/*">
+      <video controls></video>
+      <span class="status idle">submit</span>
+    </div>
+
+    <div class="card neon-green">
+      <h2>🏍 Bike Detection</h2>
+      <input type="file" accept="video/*">
+      <video controls></video>
+      <span class="status idle">submit</span>
+    </div>
+
+    <div class="card neon-yellow">
+      <h2>🚑 Ambulance Detection</h2>
+      <input type="file" accept="video/*">
+      <video controls></video>
+      <span class="status idle">submit</span>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>⚡ Powered by YOLO | SAM | Computer Vision</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

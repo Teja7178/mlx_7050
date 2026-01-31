@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0f2027, #000);
+  color: #fff;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  font-size: 3rem;
+  background: linear-gradient(90deg, #00f0ff, #ff00ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+header p {
+  opacity: 0.8;
+  margin-top: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+}
+
+input {
+  margin: 10px 0;
+}
+
+video {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+.idle {
+  background: gray;
+}
+
+/* Neon Borders */
+.neon-blue { box-shadow: 0 0 20px #00f0ff; }
+.neon-red { box-shadow: 0 0 20px #ff0033; }
+.neon-green { box-shadow: 0 0 20px #00ff99; }
+.neon-yellow { box-shadow: 0 0 20px #ffe600; }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.6;
+}
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 50px;
+  flex-wrap: wrap;
+}
+
+.see-result-btn {
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  color: #000;
+  background: linear-gradient(90deg, #00f0ff, #ff00ff);
+  box-shadow: 0 0 20px rgba(0,240,255,0.8);
+  transition: 0.3s ease;
+}
+
+.see-result-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 35px rgba(255,0,255,1);
+}
+
